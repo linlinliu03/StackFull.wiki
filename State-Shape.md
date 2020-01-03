@@ -74,9 +74,8 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    questionForm: ["Question body cannot be blank", "Title cannot be blank"],
-    answerForm: ["Answer body cannot be blank"],
+    session: ["Incorrect username/password combination","Question body cannot be blank",Title cannot 
+             be blank", "Answer body cannot be blank"],
   },
   session: { currentUserId: 2 }
 }
