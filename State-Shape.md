@@ -38,14 +38,12 @@
          id: 1,
          userId: 1,
          body: "Could use a hash to solve it",
-         answerIds: [22], 
          questionIds: [25],       
        },
        2: {
          id: 2,
          userId: 2,
          body: "The time complexity is O(n)",
-         answerIds: [30,35], 
          questionIds: [40,44],
        }
     },
