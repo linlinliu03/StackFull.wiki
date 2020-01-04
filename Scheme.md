@@ -35,17 +35,14 @@
 | id              | integer       | not null, primary key           |
 | user_id         | integer       | not null, indexed, foreign key  |
 | body            | text          | not null                        |
-| answer_id       | integer       | not null, indexed, foreign key  |
 | question_id     | integer       | not null, indexed, foreign key  |
 | created_at      | datetime      | not null                        |
 | updated_at      | datetime      | not null                        |
 
 * user_id references users
 * question_id references questions
-* answer_id references answers
 * index on user_id
 * index on question_id
-* index on answer_id
 
 # Upvotes
 
