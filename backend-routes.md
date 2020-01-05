@@ -32,9 +32,7 @@
 ### **upvotes**
 
 * POST /api/upvotes - creates a upvote
-* DELETE /api/upvotes/:id - remove a upvote
 
 ### **downvotes**
 
 * POST /api/downvotes - creates a downvote
-* DELETE /api/downvote/:id - remove a downvote
