@@ -1,1 +1,1 @@
-Welcome to the Stack-Overflow-Clone wiki!
+Welcome to the StackFull wiki!
