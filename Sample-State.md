@@ -5,14 +5,12 @@
       1: {
         id: 1,
         username: "tonny",
-        email: "tonny@gamil.com",
         askedQuestionIds: [1, 3], 
         providedAnswerIds: [2, 3],       
       },
       2: {
         id: 2,
         username: "jason",
-        email: "jason@gmail.com",
         askedQuestionIds: [2, 4], 
         providedAnswerIds: [1, 4],
       }
