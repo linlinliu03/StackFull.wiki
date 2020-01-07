@@ -12,16 +12,24 @@ Stack Full, a Stack Overflow clone,  is an online community application for anyo
 ## 3. Ask Questions
    * Logged in users can ask questions
    * Users can view a list of questions 
+   * logged-in users can edit questions
+   * logged-in users can delete questions
+   * all users can view questions
 
 ## 4. Answer Questions
    * Logged in users can answer questions 
    * The answer is displayed for each question
+   * logged-in users can edit an answer
+   * logged-in users can delete an answer
+   * all users can view the answers associated with a particular question
 
 ## 5. Search for Questions
    * Anyone can search for some questions
 
 ## 6. Upvote / Downvote Answer
    * Logged in users can upvote or downvote answers
+
+## 7. Production README
 
 
 
