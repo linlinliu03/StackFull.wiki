@@ -1,4 +1,4 @@
-# Users
+# users
 
 | column name     | data type     | details                    |
 | -------------   |:-------------:| -------------------------  |
@@ -14,7 +14,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-# Questions
+# questions
 
 | column name     | data type     | details                         |
 | -------------   |:-------------:| -------------------------       |
@@ -28,7 +28,7 @@
 * author_id references users
 * index on author_id
 
-# Answers
+# answers
 
 | column name     | data type     | details                         |
 | -------------   |:-------------:| -------------------------       |
@@ -44,7 +44,7 @@
 * index on user_id
 * index on question_id
 
-# Upvotes
+# upvotes
 
 | column name     | data type     | details                         |
 | -------------   |:-------------:| -------------------------       |
@@ -61,7 +61,7 @@
 
 // We don't need a separate index for answer_id or user_id because the first index adds it for us.
 
-# Downvotes
+# downvotes
 
 | column name     | data type     | details                         |
 | -------------   |:-------------:| -------------------------       |
