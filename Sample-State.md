@@ -42,7 +42,7 @@
          id: 2,
          userId: 2,
          body: "The time complexity is O(n)",
-         questionIds: [40,44],
+         questionIds: [40],
        }
     },
     upvotes: {
