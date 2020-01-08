@@ -20,14 +20,14 @@
         id: 1,
         title: "ruby",
         body: "How to iterate in ruby",
-        author_id:1
+        userId:1
         answerIds: [8, 9],       
       },
       2: {
         id: 2,
         title: "javascript",
         body: "How to create a class in javascript",
-        author_id:2
+        userId:2
         answerIds: [10, 11],       
       }
      },
