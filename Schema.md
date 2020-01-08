@@ -19,7 +19,7 @@
 | column name       | data type     | details                         |
 | -------------     |:-------------:| -------------------------       |
 | `id`              | integer       | not null, primary key           |
-| `author_id`       | integer       | not null, indexed, foreign key  |
+| `user_id`         | integer       | not null, indexed, foreign key  |
 | `title`           | string        | not null                        |
 | `body`            | text          | not null                        |
 | `created_at`      | datetime      | not null                        |
