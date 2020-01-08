@@ -16,7 +16,7 @@ The following routes, defined in App, will render components between NavBar and 
    * SessionForm
 * `/questions/new`
    * QuestionForm
-* `/questions/search`
+* `/questions`
    * QuestionIndex
 * `/question/:questionId`
    * QuestionShow
