@@ -5,14 +5,14 @@
       1: {
         id: 1,
         username: "tonny",
-        askedQuestionIds: [1, 3], 
-        providedAnswerIds: [2, 3],       
+        questionIds: [1, 3], 
+        answerIds: [2, 3],       
       },
       2: {
         id: 2,
         username: "jason",
-        askedQuestionIds: [2, 4], 
-        providedAnswerIds: [1, 4],
+        questionIds: [2, 4], 
+        answerIds: [1, 4],
       }
     },
     questions: {
