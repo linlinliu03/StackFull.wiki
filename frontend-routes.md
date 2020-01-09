@@ -22,6 +22,8 @@ The following routes, defined in App, will render components between NavBar and 
    * QuestionShow
       * AnswerIndex
          AnswerItem
+* `/users/:userId`
+   * UserShow
  
    
 
