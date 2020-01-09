@@ -4,15 +4,11 @@
     users: {
       1: {
         id: 1,
-        username: "tonny",
-        questionIds: [1, 3], 
-        answerIds: [2, 3],       
+        username: "tonny"      
       },
       2: {
         id: 2,
-        username: "jason",
-        questionIds: [2, 4], 
-        answerIds: [1, 4],
+        username: "jason"
       }
     },
     questions: {
