@@ -32,13 +32,13 @@
          id: 1,
          userId: 1,
          body: "Could use a hash to solve it",
-         questionIds: 25,       
+         questionId: 25,       
        },
        2: {
          id: 2,
          userId: 2,
          body: "The time complexity is O(n)",
-         questionIds: 40,
+         questionId: 40,
        }
     },
     upvotes: {
