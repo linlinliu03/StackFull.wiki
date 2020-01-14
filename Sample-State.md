@@ -16,14 +16,14 @@
         id: 1,
         title: "ruby",
         body: "How to iterate in ruby",
-        userId:1
+        userId:1,
         answerIds: [8, 9],       
       },
       2: {
         id: 2,
         title: "javascript",
         body: "How to create a class in javascript",
-        userId:2
+        userId:2,
         answerIds: [10, 11],       
       }
      },
@@ -32,34 +32,18 @@
          id: 1,
          userId: 1,
          body: "Could use a hash to solve it",
-         questionId: 25,       
+         questionId: 25,
+         upvoteIds: [2,5]
+         downvoteIds: [6,9]       
        },
        2: {
          id: 2,
          userId: 2,
          body: "The time complexity is O(n)",
          questionId: 40,
+         upvoteIds: [3,7]
+         downvoteIds: [10,21] 
        }
-    },
-    upvotes: {
-      1: {
-        id: 1,
-        answerId: 50,      
-      },
-      2: {
-        id: 2,
-        answerId: 52,         
-      }
-    },
-    downvotes: {
-      1: {
-        id: 1,
-        answerId: 60,      
-      },
-      2: {
-        id: 2,
-        answerId: 57,         
-      }
     }
   },
   errors: {
