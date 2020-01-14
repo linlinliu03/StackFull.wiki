@@ -44,7 +44,27 @@
          upvoteIds: [3,7]
          downvoteIds: [10,21] 
        }
-    }
+    },
+    upvotes: {
+       1: {
+          userId: 66,
+          answerId: 89
+        },
+       2: {
+          userId: 51,
+          answerId: 72
+        }
+     },
+     downvotes: {
+       1: {
+          userId: 90,
+          answerId: 120
+        },
+       2: {
+          userId: 103,
+          answerId: 200
+        }
+     },
   },
   errors: {
      session: ["Incorrect username/password combination","Question body cannot be blank",Title cannot 
