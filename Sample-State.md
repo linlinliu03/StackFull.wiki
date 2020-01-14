@@ -68,7 +68,7 @@
   },
   errors: {
      session: ["Incorrect username/password combination","Question body cannot be blank",Title cannot 
-             be blank", "Answer body cannot be blank"],
+             be blank", "Answer body cannot be blank","Answer has already been taken"],
   },
   session: {
      id:2,
