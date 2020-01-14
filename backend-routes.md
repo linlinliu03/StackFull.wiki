@@ -26,6 +26,7 @@
 ### **answers**
 
 * POST /api/answers - creates a answer
+* GET /api/answers - returns relevant answers (related to one specific question)
 * PATCH /api/answers/:id - edit a answer
 * DELETE /api/answers/:id - remove a answer
 
