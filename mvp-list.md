@@ -1,6 +1,6 @@
 # MVP List
 
-Stack Full, a Stack Overflow clone,  is an online community application for anyone that codes to learn, share their knowledge, and ask questions.
+Stack Full, a Stack Overflow clone,  is an open community application for anyone that codes to learn, share their knowledge, and ask questions.
 
 ## 1. Hosting on Heroku(0.5 day)
 
